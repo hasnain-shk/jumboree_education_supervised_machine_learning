@@ -8,9 +8,13 @@ Target: Chance of Admit.
 ### Analytical Approach
 
 Data preparation: cleaned column names, removed the ID column and checked for missing values, duplicates and outliers.
+
 Exploratory data analysis: univariate and bivariate plots, plus a correlation heatmap.
+
 Modelling: used an 80/20 train-test split and built OLS, Ridge and Lasso regression models, with cross-validation to tune Ridge and Lasso.
+
 Diagnostics: checked multicollinearity (VIF), residual mean, linearity, homoscedasticity (Breusch-Pagan) and residual normality.
+
 Evaluation: measured the OLS model using MAE, RMSE, R² and adjusted R².
 
 ### Skills Demonstrated
